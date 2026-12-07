@@ -221,5 +221,17 @@
                     length="32977394"
                 />
             </item>
+            <item>
+                <title>Version 2.0.1</title>
+                <pubDate>Sun, 06 Dec 2026 22:19:51 -0800</pubDate>
+                <sparkle:version>2131</sparkle:version>
+                <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+                <enclosure
+                    url="https://github.com/snow-strategy-innovation/altura-releases/releases/download/v2.0.1/AlturaCoach-2.0.1.zip"
+                    type="application/octet-stream"
+                    sparkle:edSignature="H1TerZfQRy4bqmQpEbKuY3JhZ/DJWnOBBnphWRc8cyfjjG+Z8dtnka89DFvaWt8nWGnlE1t5Wjjgufttb2wpBw=="
+                    length="33271447"
+                />
+            </item>
     </channel>
 </rss>
